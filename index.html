@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sandy & Junior 2027 | nossa viagem</title>
+<meta name="description" content="Cenários para irmos ao show de Sandy & Junior no sábado, 03/07/2027, no Nubank Parque.">
+<meta property="og:title" content="Sandy & Junior 03/07/2027: bora?">
+<meta property="og:description" content="Os jeitos de ir, quanto custa cada um e o plano para o dia da venda (03/12).">
+<meta property="og:image" content="img/estadio-show.jpg">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@200;300;400;600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eeedf7; --bg2:#e3e1f1; --card:#ffffffd9; --line:#d5d2e8;
+  --tx:#1b1f3b; --mut:#4d5175; --dim:#7a7d9c;
+  --navy:#1b1f3b;
+  --a:#c48a1c; --b:#2f8fb0; --c:#c2457a; --ok:#2e8a5a; --warn:#c4701c;
+  --holo:linear-gradient(115deg,#9fe3f5 0%,#c3b6ff 30%,#ffc4e1 55%,#fff1b8 75%,#a9f0d8 100%);
+  --holo-soft:linear-gradient(115deg,#9fe3f533 0%,#c3b6ff33 35%,#ffc4e133 65%,#a9f0d833 100%);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--tx);font:17px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;
+  background:var(--bg) fixed;background-image:radial-gradient(1200px 600px at 10% -10%,#c9e9f7 0%,transparent 60%),radial-gradient(900px 600px at 100% 10%,#f3d6ea 0%,transparent 60%),radial-gradient(900px 700px at 50% 110%,#dcd6fb 0%,transparent 60%)}
+img{max-width:100%;display:block}
+a{color:var(--b)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:Antonio,"Arial Narrow",sans-serif;font-weight:300;line-height:1.05;margin:0 0 .35em;text-transform:uppercase;letter-spacing:.02em}
+h2{font-size:clamp(2rem,6vw,3.2rem)}
+h3{font-size:1.45rem;font-weight:400}
+section{padding:64px 0}
+.kicker{font-size:.78rem;letter-spacing:.32em;text-transform:uppercase;color:var(--dim);font-weight:500;margin-bottom:10px}
+.lead{color:var(--mut);max-width:700px;font-size:1.05rem}
+.note{font-size:.88rem;color:var(--dim)}
+.grid{display:grid;gap:18px}
+@media(min-width:760px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:980px){.g4{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:620px) and (max-width:979px){.g4{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid #fff;border-radius:22px;padding:22px;box-shadow:0 10px 30px -18px #3a3f7a55;backdrop-filter:blur(6px)}
+.ico{width:1.1em;height:1.1em;stroke-width:1.75;vertical-align:-.17em;flex:none}
+.ttl{display:flex;align-items:center;gap:10px}
+.ttl .ico{width:26px;height:26px;color:var(--navy)}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:99px;font-size:.88rem;font-weight:500;background:#ffffffb3;border:1px solid #fff}
+
+/* HERO */
+.hero{position:relative;overflow:hidden;padding:56px 0 64px}
+.hero::before{content:"";position:absolute;inset:-20%;background:var(--holo);opacity:.55;filter:blur(60px);z-index:-1}
+.hero .wrap{display:grid;gap:32px;align-items:center}
+@media(min-width:900px){.hero .wrap{grid-template-columns:1.1fr .9fr}}
+.tag-top{font-size:.8rem;letter-spacing:.4em;text-transform:uppercase;font-weight:400;color:var(--mut)}
+.hero h1{font-size:clamp(3.6rem,13vw,7.2rem);font-weight:200;letter-spacing:.04em;margin:.1em 0 .1em;line-height:.95}
+.hero h1 .amp{font-weight:200;display:inline-block;background:var(--holo);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-stroke:1px #1b1f3b33}
+.hero .sub{font-size:1.1rem;letter-spacing:.42em;text-transform:uppercase;font-weight:300;color:var(--navy);margin-bottom:18px}
+.hero p{color:var(--mut);max-width:560px}
+.facts{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+.cta{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:#fff;font-weight:500;padding:14px 22px;border-radius:14px;text-decoration:none;letter-spacing:.04em}
+.hero-img{border-radius:28px;overflow:hidden;box-shadow:0 30px 60px -30px #1b1f3b88;position:relative}
+.hero-img img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-img::after{content:"";position:absolute;inset:0;background:var(--holo);mix-blend-mode:soft-light;opacity:.45}
+.count{display:flex;gap:10px;margin-top:10px;flex-wrap:wrap}
+.count div{background:#ffffffc0;border:1px solid #fff;border-radius:14px;padding:8px 14px;min-width:76px;text-align:center}
+.count b{display:block;font-size:2rem;font-family:Antonio,sans-serif;font-weight:300;line-height:1.1}
+.count span{font-size:.7rem;color:var(--mut);text-transform:uppercase;letter-spacing:.18em}
+
+nav.jump{position:sticky;top:0;z-index:5;background:#eeedf7e6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.jump .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav.jump .wrap::-webkit-scrollbar{display:none}
+nav.jump a{flex:none;display:inline-flex;align-items:center;gap:6px;color:var(--mut);text-decoration:none;font-size:.88rem;padding:7px 11px;border-radius:9px}
+nav.jump a:hover{background:#fff;color:var(--tx)}
+
+/* timeline */
+.tl{display:grid;gap:0;margin-top:22px;border-left:2px solid var(--line);margin-left:8px}
+.tl .it{position:relative;padding:0 0 18px 24px}
+.tl .it::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:#fff;border:2px solid var(--dim)}
+.tl .it.hot::before{background:var(--holo);border-color:var(--navy)}
+.tl .d{font-family:Antonio,sans-serif;font-size:1.25rem;font-weight:400;letter-spacing:.04em}
+
+/* cenários */
+.scn{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.scn .ph{position:relative}
+.scn .ph img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scn .letter{position:absolute;left:14px;bottom:-26px;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-family:Antonio,sans-serif;font-size:2rem;font-weight:400;color:#fff;box-shadow:0 8px 20px -8px #0006}
+.scn.A .letter{background:var(--a)} .scn.B .letter{background:var(--b)} .scn.C .letter{background:var(--c)} .scn.D .letter{background:var(--navy)}
+.scn .top{padding:36px 20px 14px;flex:1}
+.scn ul{margin:10px 0 0;padding:0;list-style:none;color:var(--mut);font-size:.95rem;display:grid;gap:6px}
+.scn ul li{display:grid;grid-template-columns:20px 1fr;gap:8px}
+.scn ul li .ico{margin-top:4px;color:var(--dim)}
+.scn .price{border-top:1px dashed var(--line);padding:14px 20px;display:grid;grid-template-columns:1fr 1fr;gap:10px;background:#ffffff80}
+.scn .price small{display:block;color:var(--dim);font-size:.75rem;text-transform:uppercase;letter-spacing:.08em}
+.scn .price b{font-size:1.6rem;font-family:Antonio,sans-serif;font-weight:400}
+.rate{display:grid;grid-template-columns:96px 1fr;gap:6px 10px;font-size:.8rem;color:var(--mut);margin-top:14px;align-items:center}
+.meter{display:flex;gap:4px}
+.meter i{flex:1;height:6px;border-radius:3px;background:#1b1f3b14}
+.scn.A .meter i.on{background:var(--a)} .scn.B .meter i.on{background:var(--b)} .scn.C .meter i.on{background:var(--c)}
+
+/* tabela */
+.tbl{width:100%;border-collapse:collapse;font-size:.95rem}
+.tbl th,.tbl td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.tbl th:first-child,.tbl td:first-child{text-align:left;white-space:normal}
+.tbl thead th{color:var(--dim);font-weight:500;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em}
+.tbl tfoot td{font-weight:600;border-bottom:none}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+#pagar .tbl td:first-child{min-width:190px}
+.preco{text-align:right;white-space:nowrap}.preco b{display:block}.preco small{display:block;font-size:.75rem;color:var(--dim)}
+.vsetor{margin-top:18px}
+.vtit{display:flex;align-items:center;gap:10px;font-family:Antonio,sans-serif;font-size:1.3rem;text-transform:uppercase;letter-spacing:.04em;margin-bottom:8px}
+.vtit .sw{width:16px;height:16px;border-radius:4px}
+.vgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.yt{all:unset;cursor:pointer;position:relative;display:block;border-radius:16px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 10px 24px -16px #1b1f3b99}
+.yt img{width:100%;height:100%;object-fit:cover}
+.yt .play{position:absolute;inset:0;display:grid;place-items:center}
+.yt .play .ico{width:54px;height:54px;padding:14px;border-radius:50%;background:#ffffffe0;color:var(--navy)}
+.yt .leg{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 9px;background:linear-gradient(transparent,#000c);color:#fff;font-size:.85rem;line-height:1.25}
+.yt .leg small{display:block;opacity:.75;font-size:.75rem}
+.yt iframe{width:100%;height:100%;border:0;display:block}
+
+.grupo{margin-top:18px;border-radius:24px;overflow:hidden;box-shadow:0 20px 40px -24px #1b1f3b99}
+.grupo img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.nos{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:18px}
+@media(min-width:760px){.nos{grid-template-columns:repeat(4,1fr)}}
+.nos a.ig{display:block;color:inherit;text-decoration:none}
+.nos a.ig:hover figure{transform:translateY(-3px)}
+.nos figure{transition:transform .2s;margin:0;border-radius:20px;overflow:hidden;position:relative;box-shadow:0 14px 30px -18px #1b1f3b88}
+.nos img{aspect-ratio:4/5;object-fit:cover;width:100%}
+.nos figcaption{position:absolute;left:10px;bottom:10px;background:#ffffffe6;color:var(--navy);font-family:Antonio,sans-serif;font-size:1.05rem;letter-spacing:.08em;text-transform:uppercase;padding:3px 12px;border-radius:9px}
+@media(max-width:899px){.hero-img img{aspect-ratio:4/3}}
+.hero-img.oficial img{aspect-ratio:1/1}
+.hero-img.oficial::after{display:none}
+
+/* simulador */
+.sim{display:grid;gap:18px}
+@media(min-width:760px){.sim{grid-template-columns:1.1fr .9fr}}
+.lbl{font-weight:500;font-size:.85rem;text-transform:uppercase;letter-spacing:.12em;color:var(--mut)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 16px}
+.seg button{font:inherit;font-size:.92rem;background:#fff;color:var(--tx);border:1px solid var(--line);border-radius:11px;padding:9px 13px;cursor:pointer}
+.seg button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.seg.off{opacity:.35;pointer-events:none}
+.out{font-family:Antonio,sans-serif;font-size:4rem;font-weight:300;line-height:1}
+.bars{margin-top:16px;display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:112px 1fr 80px;gap:8px;align-items:center;font-size:.86rem;color:var(--mut)}
+.bar .t{height:10px;border-radius:5px;background:#1b1f3b10;overflow:hidden}
+.bar .t i{display:block;height:100%;background:linear-gradient(90deg,#7cc6e0,#a99af5,#e98bb8);border-radius:5px;transition:width .4s}
+.bar span:last-child{text-align:right;color:var(--tx)}
+
+/* setores */
+.stad{border-radius:22px;padding:12px;background:#1b1f3b}
+.legend{display:grid;gap:14px;font-size:.95rem}
+.legend > div{display:grid;grid-template-columns:16px 1fr auto;gap:12px;align-items:start}
+.legend i.sw{width:16px;height:16px;border-radius:4px;margin-top:5px}
+.badge{font-size:.7rem;font-weight:600;padding:2px 8px;border-radius:6px;background:var(--ok);color:#fff;margin-left:6px;vertical-align:middle;letter-spacing:.06em;text-transform:uppercase}
+
+/* airbnb */
+.ab{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+.ab a{text-decoration:none;color:inherit}
+.ab .c{padding:0;overflow:hidden;height:100%;display:flex;flex-direction:column;transition:transform .2s}
+.ab a:hover .c{transform:translateY(-3px)}
+.ab img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.ab .b{padding:14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.ab .n{font-weight:500;font-size:1rem;line-height:1.35}
+.ab .m{font-size:.82rem;color:var(--mut);display:flex;flex-wrap:wrap;gap:4px 12px}
+.ab .m span{display:inline-flex;align-items:center;gap:5px}
+.ab .p{margin-top:auto;padding-top:8px;display:flex;justify-content:space-between;align-items:baseline}
+.ab .p b{font-family:Antonio,sans-serif;font-size:1.5rem;font-weight:400}
+
+/* roteiro / lugares */
+.slot{display:grid;grid-template-columns:62px 1fr;gap:12px;align-items:start;margin-top:12px}
+.slot .h{font-family:Antonio,sans-serif;font-size:1.05rem;letter-spacing:.04em;color:var(--c)}
+.slot p{margin:0;color:var(--mut);font-size:.94rem}
+.slot p b{color:var(--tx);font-weight:500}
+.place{padding:0;overflow:hidden}
+.place img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.place .b{padding:14px 16px}
+.place .b h3{font-size:1.25rem;margin-bottom:.2em}
+.place .b p{margin:0;font-size:.9rem;color:var(--mut)}
+.place .b .meta{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:.82rem;color:var(--dim)}
+.place .b .meta span{display:inline-flex;align-items:center;gap:5px}
+
+/* passos */
+.steps{display:grid;gap:16px}
+.steps .st{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.steps .n{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--navy);color:#fff;font-family:Antonio,sans-serif;font-size:1.3rem}
+.steps p{margin:2px 0 0;color:var(--mut);font-size:.94rem}
+
+.chk{list-style:none;padding:0;margin:0;display:grid;gap:9px}
+.chk li{display:grid;grid-template-columns:22px 1fr;gap:8px;color:var(--mut);font-size:.94rem}
+.chk li .ico{margin-top:4px}
+.chk .y{color:var(--ok)} .chk .x{color:var(--c)}
+
+/* enquete */
+.poll{background:var(--navy);color:#fff;border-radius:26px;padding:28px;position:relative;overflow:hidden}
+.poll::before{content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;background:var(--holo);opacity:.25;filter:blur(40px)}
+.poll > *{position:relative}
+.poll h2{color:#fff}
+.poll .q{background:#ffffff14;border:1px solid #ffffff22;border-radius:16px;padding:14px 16px;margin-top:12px}
+.poll .q b{display:flex;align-items:center;gap:8px;margin-bottom:6px;font-weight:500}
+.poll .q div{font-size:.94rem;color:#d9dbf0}
+.poll .lead{color:#d9dbf0}
+
+footer{padding:40px 0 60px;color:var(--dim);font-size:.82rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="tag-top">Sine · Aline · Jeniffer · Rodrigo</div>
+      <h1>Sandy <span class="amp">&amp;</span> Junior</h1>
+      <div class="sub">Nada é por acaso</div>
+      <p>A residência deles no Nubank Parque (antigo Allianz), em São Paulo. A ideia é irmos no show de <b>sábado, 03 de julho de 2027</b>. Aqui estão os jeitos de ir, quanto sai para cada um e o plano para não ficarmos sem ingresso.</p>
+      <div class="facts">
+        <span class="chip"><i data-lucide="calendar-heart" class="ico"></i>sáb 03/07/2027</span>
+        <span class="chip"><i data-lucide="door-open" class="ico"></i>portões 16h · show 19h30</span>
+        <span class="chip"><i data-lucide="map-pin" class="ico"></i>Nubank Parque · Barra Funda</span>
+      </div>
+      <a class="cta" href="#cenarios">Ver os cenários <i data-lucide="arrow-down" class="ico"></i></a>
+      <p class="note" style="margin:26px 0 4px">Faltam para a venda geral (qui 03/12, 10h):</p>
+      <div class="count" id="count"></div>
+    </div>
+    <div class="hero-img oficial"><img src="img/oficial-poster.jpg" alt="Pôster oficial de Sandy e Junior, Nada É Por Acaso"></div>
+  </div>
+</header>
+
+<nav class="jump"><div class="wrap">
+  <a href="#datas"><i data-lucide="calendar" class="ico"></i>Datas</a>
+  <a href="#cenarios"><i data-lucide="route" class="ico"></i>Cenários</a>
+  <a href="#pagar"><i data-lucide="calendar-clock" class="ico"></i>Quando pagar</a>
+  <a href="#simulador"><i data-lucide="calculator" class="ico"></i>Simulador</a>
+  <a href="#setores"><i data-lucide="armchair" class="ico"></i>Setores</a>
+  <a href="#meia"><i data-lucide="id-card" class="ico"></i>Meia</a>
+  <a href="#comida"><i data-lucide="utensils" class="ico"></i>Comida</a>
+  <a href="#airbnb"><i data-lucide="house" class="ico"></i>Airbnb</a>
+  <a href="#passeios"><i data-lucide="camera" class="ico"></i>Passeios</a>
+  <a href="#compra"><i data-lucide="ticket" class="ico"></i>Dia da venda</a>
+  <a href="#mais"><i data-lucide="users" class="ico"></i>Mais gente</a>
+  <a href="#dicas"><i data-lucide="lightbulb" class="ico"></i>Dicas</a>
+  <a href="#votar"><i data-lucide="vote" class="ico"></i>Votar</a>
+</div></nav>
+
+<!-- NÓS 4 -->
+<section id="nos" style="padding-top:40px"><div class="wrap">
+  <div class="kicker">Quem vai</div>
+  <h2>Nós 4, já no clima</h2>
+  <div class="grupo"><img src="img/nos/grupo.jpg" alt="Sine, Aline, Jeniffer e Rodrigo juntos no show com o cartaz Nada É Por Acaso"></div>
+  <div class="nos">
+    <a class="ig" href="https://www.instagram.com/sineschutz/" target="_blank" rel="noopener" aria-label="Instagram de Sine"><figure><img src="img/nos/sine.jpg" alt="Sine no show com a faixa e o cartaz"><figcaption>Sine <i data-lucide="instagram" class="ico"></i></figcaption></figure></a>
+    <a class="ig" href="https://www.instagram.com/alinecoutinho.oficial/" target="_blank" rel="noopener" aria-label="Instagram de Aline"><figure><img src="img/nos/aline.jpg" alt="Aline no show com a faixa e o cartaz"><figcaption>Aline <i data-lucide="instagram" class="ico"></i></figcaption></figure></a>
+    <a class="ig" href="https://www.instagram.com/jenibitt/" target="_blank" rel="noopener" aria-label="Instagram de Jeniffer"><figure><img src="img/nos/jeniffer.jpg" alt="Jeniffer no show com a faixa e o cartaz"><figcaption>Jeniffer <i data-lucide="instagram" class="ico"></i></figcaption></figure></a>
+    <a class="ig" href="https://www.instagram.com/rodrigowagoncalves/" target="_blank" rel="noopener" aria-label="Instagram de Rodrigo"><figure><img src="img/nos/rodrigo.jpg" alt="Rodrigo no show com a faixa e o cartaz"><figcaption>Rodrigo <i data-lucide="instagram" class="ico"></i></figcaption></figure></a>
+  </div>
+  <p class="note" style="margin-top:10px">Montagem feita com IA, só para entrar no clima. A de verdade a gente tira lá. Toque na foto para abrir o Instagram de cada um.</p>
+</div></section>
+
+<!-- DATAS -->
+<section id="datas"><div class="wrap">
+  <div class="kicker">O que já se sabe</div>
+  <h2>As datas que importam</h2>
+  <p class="lead">São 6 shows em julho (dias 01, 03, 09, 11, 23 e 25). O único num <b>sábado é o dia 03</b>, por isso a sugestão é esse. Se alguém preferir outra data, o plano muda pouco.</p>
+  <div class="grid g2" style="margin-top:8px">
+    <div class="tl">
+      <div class="it"><div class="d">01 e 02/12</div><div><b>Pré-venda só para cartão Elo</b>, a partir das 10h. Se alguém tiver Elo, é a melhor chance de garantir antes da multidão.</div></div>
+      <div class="it hot"><div class="d">03/12 · 10h</div><div><b>Venda geral</b> na Ticketmaster. É aqui que a gente entra junto na fila (plano mais abaixo).</div></div>
+      <div class="it"><div class="d">22/12</div><div>Último dia do <b>preço promocional da excursão</b> (Pix à vista).</div></div>
+    </div>
+    <div class="tl">
+      <div class="it hot"><div class="d">sex 02/07</div><div>Saída de Florianópolis à noite.</div></div>
+      <div class="it hot"><div class="d">sáb 03/07</div><div><b>O show.</b> Portões às 16h, início às 19h30.</div></div>
+      <div class="it"><div class="d">dom 04/07</div><div>Passeio leve e volta para casa.</div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- CENÁRIOS -->
+<section id="cenarios"><div class="wrap">
+  <div class="kicker">Os jeitos de ir</div>
+  <h2>Cenário A, B ou C?</h2>
+  <p class="lead">Valores <b>por pessoa</b>, já com a taxa de 20% do site no ingresso. Simulação para 4 pessoas.</p>
+  <div class="card" style="margin-top:16px;display:flex;gap:14px;align-items:flex-start;border:2px solid #c3b6ff"><i data-lucide="sofa" class="ico" style="width:28px;height:28px;margin-top:2px"></i><div><b>Sobre os quartos:</b> procurei apês de 2 quartos para vocês três ficarem nos quartos, só entre vocês. <b>Eu durmo no sofá da sala.</b> Todos os apês da lista têm sala separada dos quartos.</div></div>
+
+  <div class="grid g3" style="margin-top:24px">
+    <article class="card scn A">
+      <div class="ph"><img src="img/petry.jpg" alt="Folheto da excursão da Petry para o show" style="object-position:center 20%"><div class="letter">A</div></div>
+      <div class="top">
+        <h3>Excursão bate-volta</h3>
+        <ul>
+          <li><i data-lucide="bus" class="ico"></i><span>Petry Excursões, sai <b>sex 02/07 às 20h</b> do Terminal Cidade de Florianópolis (antigo, plataforma 5)</span></li>
+          <li><i data-lucide="sandwich" class="ico"></i><span>Leva e traz; lanche cortesia depois do show</span></li>
+          <li><i data-lucide="external-link" class="ico"></i><span><a href="https://www.instagram.com/excursoespetry/p/DgLm2GGRm8e/" target="_blank" rel="noopener">Ver a publicação da Petry</a> · <a href="https://www.petryexcursoes.com.br" target="_blank" rel="noopener">site</a></span></li>
+          <li><i data-lucide="moon" class="ico"></i><span>Sem hotel: dorme no ônibus na ida e na volta</span></li>
+          <li><i data-lucide="ticket-x" class="ico"></i><span>Não inclui o ingresso</span></li>
+        </ul>
+        <div class="rate">
+          <span>Preço</span><div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <span>Conforto</span><div class="meter"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <span>Tempo em SP</span><div class="meter"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+      <div class="price"><div><small>Cadeira inferior</small><b>R$ 1.380</b></div><div><small>Pista premium</small><b>R$ 1.500</b></div></div>
+    </article>
+
+    <article class="card scn B">
+      <div class="ph"><img src="img/ab3.jpg" alt="Sala de apartamento de 2 quartos perto do estádio"><div class="letter">B</div></div>
+      <div class="top">
+        <h3>Avião + Airbnb</h3>
+        <ul>
+          <li><i data-lucide="plane" class="ico"></i><span>LATAM <b>direto Florianópolis para Congonhas</b>, sex 19h20 ou 20h45 (1h10 de voo), volta domingo</span></li>
+          <li><i data-lucide="house" class="ico"></i><span>2 noites num apê a 5 a 10 min a pé do estádio: os 2 quartos para vocês, eu no sofá da sala</span></li>
+          <li><i data-lucide="sun" class="ico"></i><span>Sábado de manhã livre e domingo em SP</span></li>
+          <li><i data-lucide="sparkles" class="ico"></i><span>O mais confortável, e o mais caro</span></li>
+          <li><i data-lucide="external-link" class="ico"></i><span><a href="https://www.google.com/travel/flights?q=Voos%20de%20FLN%20para%20SAO%20em%202027-07-02%20volta%202027-07-04&hl=pt-BR&curr=BRL" target="_blank" rel="noopener">Ver os voos no Google Voos</a></span></li>
+        </ul>
+        <div class="rate">
+          <span>Preço</span><div class="meter"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <span>Conforto</span><div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <span>Tempo em SP</span><div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        </div>
+      </div>
+      <div class="price"><div><small>Cadeira inferior</small><b>R$ 2.550</b></div><div><small>Pista premium</small><b>R$ 2.670</b></div></div>
+    </article>
+
+    <article class="card scn C">
+      <div class="ph"><img src="img/ab1.jpg" alt="Apartamento ao lado do metrô Barra Funda"><div class="letter">C</div></div>
+      <div class="top">
+        <h3>Ônibus de linha + Airbnb</h3>
+        <ul>
+          <li><i data-lucide="bus-front" class="ico"></i><span>Ônibus da rodoviária (Catarinense, Penha, Eucatur ou Buser), sai sex ~19h e chega <b>sáb ~8h20 na Barra Funda</b>, a 15 min a pé do estádio</span></li>
+          <li><i data-lucide="bed-double" class="ico"></i><span>1 noite de Airbnb (sáb para dom): quartos para vocês, eu no sofá da sala</span></li>
+          <li><i data-lucide="sunrise" class="ico"></i><span>Volta dom à noite, chega seg de manhã</span></li>
+          <li><i data-lucide="scale" class="ico"></i><span>Meio-termo: barato e com cama</span></li>
+          <li><i data-lucide="external-link" class="ico"></i><span>Ver horários e preços: <a href="https://www.buser.com.br/onibus/florianopolis-sc/sao-paulo-sp" target="_blank" rel="noopener">Buser</a> · <a href="https://deonibus.com/passagens-de-onibus/florianopolis-sc-todos-para-sao-paulo-sp-todos" target="_blank" rel="noopener">DeÔnibus</a> · <a href="https://www.catarinense.net" target="_blank" rel="noopener">Catarinense</a></span></li>
+        </ul>
+        <div class="rate">
+          <span>Preço</span><div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+          <span>Conforto</span><div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+          <span>Tempo em SP</span><div class="meter"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></div>
+        </div>
+      </div>
+      <div class="price"><div><small>Cadeira inferior</small><b>R$ 1.540</b></div><div><small>Pista premium</small><b>R$ 1.660</b></div></div>
+    </article>
+  </div>
+
+  <h3 class="ttl" style="margin-top:44px"><i data-lucide="receipt" class="ico"></i>De onde vem cada número (por pessoa)</h3>
+  <div class="scroll card" style="margin-top:10px">
+  <table class="tbl">
+    <thead><tr><th>Item</th><th style="color:var(--a)">A · Excursão</th><th style="color:var(--b)">B · Avião</th><th style="color:var(--c)">C · Ônibus</th></tr></thead>
+    <tbody>
+      <tr><td>Transporte ida e volta</td><td>R$ 550</td><td>R$ 1.291</td><td>≈ R$ 470</td></tr>
+      <tr><td>Hospedagem (apê dividido por 4)</td><td>não tem</td><td>≈ R$ 220 <span class="note">(2 noites)</span></td><td>≈ R$ 110 <span class="note">(1 noite)</span></td></tr>
+      <tr><td>Uber aeroporto e apê (dividido por 4)</td><td>não tem</td><td>≈ R$ 30</td><td>a pé</td></tr>
+      <tr><td>Comida e passeios</td><td>≈ R$ 120</td><td>≈ R$ 300</td><td>≈ R$ 250</td></tr>
+      <tr><td><b>Subtotal da viagem</b></td><td><b>R$ 670</b></td><td><b>R$ 1.840</b></td><td><b>R$ 830</b></td></tr>
+      <tr><td>Ingresso cadeira inferior: R$ 590 + 20% de taxa do site</td><td>R$ 708</td><td>R$ 708</td><td>R$ 708</td></tr>
+      <tr><td>ou pista premium: R$ 690 + 20% de taxa do site</td><td>R$ 828</td><td>R$ 828</td><td>R$ 828</td></tr>
+    </tbody>
+    <tfoot><tr><td>Total com cadeira inferior</td><td style="color:var(--a)">R$ 1.378</td><td style="color:var(--b)">R$ 2.547</td><td style="color:var(--c)">R$ 1.538</td></tr>
+    <tr><td>Total com pista premium</td><td style="color:var(--a)">R$ 1.498</td><td style="color:var(--b)">R$ 2.667</td><td style="color:var(--c)">R$ 1.658</td></tr></tfoot>
+  </table>
+  </div>
+  <p class="note">Voo: Google Voos em 28/11, LATAM direto, ida e volta de 02 a 04/07, preço considerado “normal” pelo Google. Sobe com o tempo, ainda mais nas férias de julho. Ônibus de linha: a venda para julho ainda não abriu; usei a média atual do trecho (convencional e semi-leito de R$ 130 a R$ 350, leito por volta de R$ 336). Airbnb: total com taxas para as datas exatas, dividido por 4. “≈” é estimativa.</p>
+</div></section>
+
+<!-- QUANDO PAGAR -->
+<section id="pagar" style="padding-top:0"><div class="wrap">
+  <h3 class="ttl"><i data-lucide="calendar-clock" class="ico"></i>Quando cada coisa é paga (por pessoa)</h3>
+  <p class="note" style="max-width:720px">Agora só precisa sair o ingresso. O resto dá para ir pagando até julho, cada coisa no melhor momento para comprar.</p>
+  <div class="scroll card" style="margin-top:10px">
+  <table class="tbl">
+    <thead><tr><th>Quando</th><th style="color:var(--a)">A · Excursão</th><th style="color:var(--b)">B · Avião</th><th style="color:var(--c)">C · Ônibus</th></tr></thead>
+    <tbody>
+      <tr><td><b>03/12</b> · ingresso cadeira inferior (R$ 590 + 20% de taxa)<br><span class="note">até 6x sem juros no cartão</span></td><td>R$ 708</td><td>R$ 708</td><td>R$ 708</td></tr>
+      <tr><td><b>Até 22/12</b> · excursão no Pix<br><span class="note">preço promocional à vista</span></td><td>R$ 550</td><td>não tem</td><td>não tem</td></tr>
+      <tr><td><b>Dezembro</b> · reservar o Airbnb<br><span class="note">logo depois do ingresso, com cancelamento grátis; dá para parcelar</span></td><td>não tem</td><td>≈ R$ 220</td><td>≈ R$ 110</td></tr>
+      <tr><td><b>Janeiro a março</b> · passagem aérea<br><span class="note">acompanhar o preço no Google Voos e comprar na baixa; julho é férias e encarece perto da data</span></td><td>não tem</td><td>≈ R$ 1.291</td><td>não tem</td></tr>
+      <tr><td><b>Abril e maio</b> · passagem de ônibus<br><span class="note">a venda abre cerca de 2 a 3 meses antes</span></td><td>não tem</td><td>não tem</td><td>≈ R$ 470</td></tr>
+      <tr><td><b>Na viagem</b> · comida, Uber e passeios</td><td>≈ R$ 120</td><td>≈ R$ 330</td><td>≈ R$ 250</td></tr>
+    </tbody>
+    <tfoot><tr><td>Sai em dezembro</td><td style="color:var(--a)">R$ 1.258</td><td style="color:var(--b)">≈ R$ 928</td><td style="color:var(--c)">≈ R$ 818</td></tr></tfoot>
+  </table>
+  </div>
+</div></section>
+
+<!-- SIMULADOR -->
+<section id="simulador"><div class="wrap">
+  <div class="kicker">Mexe aí</div>
+  <h2>Quanto fica para mim?</h2>
+  <p class="lead">Escolha o cenário, o setor e o apê. O valor é por pessoa.</p>
+  <div class="sim" style="margin-top:20px">
+    <div class="card">
+      <div class="lbl">Cenário</div>
+      <div class="seg" data-k="scn"><button data-v="A" class="on">A · Excursão</button><button data-v="B">B · Avião</button><button data-v="C">C · Ônibus</button></div>
+      <div class="lbl">Setor</div>
+      <div class="seg" data-k="set"><button data-v="420">Cadeira superior</button><button data-v="468">Pista</button><button data-v="708" class="on">Cadeira inferior</button><button data-v="828">Pista premium</button></div>
+      <div class="lbl">Ingresso</div>
+      <div class="seg" data-k="meia"><button data-v="1" class="on">Inteira</button><button data-v="0.5">Meia-entrada</button></div>
+      <div class="lbl">Comida</div>
+      <div class="seg" data-k="food"><button data-v="0.633">Econômico</button><button data-v="1" class="on">Equilibrado</button><button data-v="2">Caprichado</button></div>
+      <div class="lbl">Airbnb (total de 2 noites)</div>
+      <div class="seg" data-k="ab"><button data-v="766">R$ 766</button><button data-v="870" class="on">R$ 870</button><button data-v="1454">R$ 1.454</button><button data-v="1770">R$ 1.770</button></div>
+      <div class="lbl">Pessoas dividindo o apê</div>
+      <div class="seg" data-k="pp"><button data-v="4" class="on">4</button><button data-v="5">5</button><button data-v="6">6</button></div>
+    </div>
+    <div class="card">
+      <div class="lbl">Fica por pessoa</div>
+      <div class="out" id="tot">R$ 0</div>
+      <div class="note" id="obs" style="margin-top:6px"></div>
+      <div class="bars" id="bars"></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SETORES -->
+<section id="setores"><div class="wrap">
+  <div class="kicker">Onde ficar no estádio</div>
+  <h2>Cadeira inferior ou pista premium?</h2>
+  <div class="grid g2" style="margin-top:20px;align-items:start">
+    <div class="card" style="padding:12px;background:#fff"><img src="img/mapa-oficial.png" alt="Mapa oficial dos setores do Nubank Parque para o show" style="width:100%;max-width:460px;margin:0 auto"><p class="note" style="text-align:center;margin:8px 0 0">Mapa oficial da Ticketmaster (ilustrativo)</p></div>
+    <div>
+      <div class="legend card">
+        <div><i class="sw" style="background:#ffb534"></i><span><b>Cadeira inferior</b> <span class="badge">minha sugestão</span><br><span class="note">Sentadas, mais perto e mais baixo que a superior. Atenção: a Ticketmaster não diz se é numerada, e no Allianz as cadeiras costumam ser <b>sem lugar marcado</b> (senta onde quiser dentro do setor). Por isso vale chegar perto da abertura dos portões para pegar a lateral perto do palco e sentar juntos.</span></span><span class="preco"><b>R$ 590</b><small>R$ 708 no site</small></span></div>
+        <div><i class="sw" style="background:#0451e0"></i><span><b>Pista premium</b><br><span class="note">A mais perto do palco, mas em pé o show inteiro, e quem quer ficar na frente precisa chegar cedo.</span></span><span class="preco"><b>R$ 690</b><small>R$ 828 no site</small></span></div>
+        <div><i class="sw" style="background:#22fff0"></i><span><b>Cadeira superior</b> <span class="note">(plano B mais barato)</span><br><span class="note">A visão no Allianz é boa, mas é bem íngreme e mais longe.</span></span><span class="preco"><b>R$ 350</b><small>R$ 420 no site</small></span></div>
+        <div><i class="sw" style="background:#a832ff"></i><span><b>Pista</b><br><span class="note">Em pé, atrás da premium.</span></span><span class="preco"><b>R$ 390</b><small>R$ 468 no site</small></span></div>
+      </div>
+      <p class="note" style="margin-top:12px"><i data-lucide="star" class="ico"></i> <b>Melhor custo-benefício:</b> cadeira inferior (amarela no mapa) nas <b>laterais, logo depois da parte cinza</b> (a área ao lado do palco não é vendida). Os perfis de dicas de show batem nisso: quem quer ficar sentada, garantir o lugar e esperar tranquila deve ir de cadeira, e a visão no Allianz é boa porque não tem marquise na frente, como no Morumbi.</p>
+      <div class="card" style="margin-top:12px;padding:14px 16px"><b>Como ler os preços:</b> <span class="note">o primeiro valor é o preço do ingresso (o que a Ticketmaster divulga). Comprando pelo site, ela cobra 20% de taxa, então sai do cartão o valor “no site”. Exemplo: cadeira inferior R$ 590 + R$ 118 de taxa = <b>R$ 708</b>. Na bilheteria do estádio não tem taxa, mas ela fica em SP.</span></div>
+      <p class="note">Meia-entrada só com documento (estudante, professor, 60+ etc.). Veja quem tem direito mais abaixo.</p>
+    </div>
+  </div>
+  <h3 class="ttl" style="margin-top:34px"><i data-lucide="eye" class="ico"></i>Como se vê de cada setor</h3>
+  <p class="note">Vídeos gravados por fãs em outros shows no estádio, de pontos diferentes de cada setor. Toque para assistir aqui mesmo.</p>
+  <div class="vsetor"><div class="vtit"><i class="sw" style="background:#0451e0"></i>Pista premium</div><div class="vgrid">
+    <button class="yt" data-id="V6JEH_UUok8" aria-label="Assistir: Na pista premium, perto do palco"><img loading="lazy" src="https://i.ytimg.com/vi/V6JEH_UUok8/maxresdefault.jpg" alt="Na pista premium, perto do palco"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Na pista premium, perto do palco</b><small>Imagine Dragons, 2023</small></span></button>
+    <button class="yt" data-id="suLo5hbs2Zc" aria-label="Assistir: Pista premium no meio da multidão"><img loading="lazy" src="https://i.ytimg.com/vi/suLo5hbs2Zc/maxresdefault.jpg" alt="Pista premium no meio da multidão"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Pista premium no meio da multidão</b><small>Paul McCartney, 2014</small></span></button>
+  </div></div>
+  <div class="vsetor"><div class="vtit"><i class="sw" style="background:#a832ff"></i>Pista</div><div class="vgrid">
+    <button class="yt" data-id="k6Spz_5baws" aria-label="Assistir: Grade da pista comum"><img loading="lazy" src="https://i.ytimg.com/vi/k6Spz_5baws/maxresdefault.jpg" alt="Grade da pista comum"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Grade da pista comum</b><small>Katy Perry, 2018</small></span></button>
+    <button class="yt" data-id="EhJ7jkZR5sw" aria-label="Assistir: Meio da pista comum"><img loading="lazy" src="https://i.ytimg.com/vi/EhJ7jkZR5sw/sddefault.jpg" alt="Meio da pista comum"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Meio da pista comum</b><small>show no Allianz</small></span></button>
+  </div></div>
+  <div class="vsetor"><div class="vtit"><i class="sw" style="background:#ffb534"></i>Cadeira inferior</div><div class="vgrid">
+    <button class="yt" data-id="vc3OyT18iig" aria-label="Assistir: Meio da cadeira inferior"><img loading="lazy" src="https://i.ytimg.com/vi/vc3OyT18iig/maxresdefault.jpg" alt="Meio da cadeira inferior"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Meio da cadeira inferior</b><small>show no Allianz</small></span></button>
+    <button class="yt" data-id="NkKmPRGb4O8" aria-label="Assistir: Fileira da frente (Aa), portão C"><img loading="lazy" src="https://i.ytimg.com/vi/NkKmPRGb4O8/maxresdefault.jpg" alt="Fileira da frente (Aa), portão C"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Fileira da frente (Aa), portão C</b><small>RBD</small></span></button>
+    <button class="yt" data-id="J7wQDxqa504" aria-label="Assistir: Lateral, antes do show"><img loading="lazy" src="https://i.ytimg.com/vi/J7wQDxqa504/maxresdefault.jpg" alt="Lateral, antes do show"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Lateral, antes do show</b><small>show no Allianz</small></span></button>
+  </div></div>
+  <div class="vsetor"><div class="vtit"><i class="sw" style="background:#22c8c0"></i>Cadeira superior</div><div class="vgrid">
+    <button class="yt" data-id="7uBbLsywV_k" aria-label="Assistir: Fundo da cadeira superior"><img loading="lazy" src="https://i.ytimg.com/vi/7uBbLsywV_k/hqdefault.jpg" alt="Fundo da cadeira superior"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Fundo da cadeira superior</b><small>Deep Purple, 2023</small></span></button>
+    <button class="yt" data-id="yHkpoX1XiFU" aria-label="Assistir: Superior norte, de frente para o palco"><img loading="lazy" src="https://i.ytimg.com/vi/yHkpoX1XiFU/maxresdefault.jpg" alt="Superior norte, de frente para o palco"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Superior norte, de frente para o palco</b><small>show no Allianz</small></span></button>
+    <button class="yt" data-id="Rz73yHMsPa0" aria-label="Assistir: Superior lateral"><img loading="lazy" src="https://i.ytimg.com/vi/Rz73yHMsPa0/maxresdefault.jpg" alt="Superior lateral"><span class="play"><i data-lucide="play" class="ico"></i></span><span class="leg"><b>Superior lateral</b><small>Katy Perry, 2018</small></span></button>
+  </div></div>
+  <div class="grid g2" style="margin-top:18px">
+    <div class="card"><h3 class="ttl"><i data-lucide="thermometer-snowflake" class="ico"></i>E o sol? O problema é o frio</h3><p class="note">O sol quase não pesa: as arquibancadas são cobertas e em julho ele se põe por volta das 17h30. Só bate entre a abertura dos portões e o pôr do sol, mais na pista e no lado leste. À noite faz de 10 °C a 13 °C: <b>levem casaco de verdade</b>.</p></div>
+    <div class="card"><h3 class="ttl"><i data-lucide="glass-water" class="ico"></i>Extras da pista premium</h3><p class="note">Upgrade de entrada antecipada: mais R$ 500 (não inclui o ingresso). Pacote open bar (água, cerveja e refrigerante, e entrada antes de todos): R$ 1.450 a inteira. Na minha opinião, não vale para a gente.</p></div>
+  </div>
+</div></section>
+
+<!-- MEIA -->
+<section id="meia"><div class="wrap">
+  <div class="kicker">Alguém tem direito?</div>
+  <h2>Meia-entrada</h2>
+  <p class="lead">Quem se encaixar paga metade. Cada CPF compra no máximo 2 meias. A Ticketmaster pede o documento na compra e de novo na entrada do estádio: sem ele, paga a diferença ou não entra.</p>
+  <div class="grid g2" style="margin-top:22px;align-items:start">
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="id-card" class="ico"></i>Quem tem direito</h3>
+      <ul class="chk">
+        <li><i data-lucide="graduation-cap" class="ico y"></i><span><b>Estudantes</b> matriculados (inclusive pós e EAD), com a Carteira de Identificação Estudantil (CIE) válida.</span></li>
+        <li><i data-lucide="hand-heart" class="ico y"></i><span><b>Pessoas 60+</b>, com documento com foto.</span></li>
+        <li><i data-lucide="accessibility" class="ico y"></i><span><b>Pessoas com deficiência</b> (e o acompanhante, quando necessário), com cartão do BPC ou laudo/documento que comprove.</span></li>
+        <li><i data-lucide="sprout" class="ico y"></i><span><b>Jovens de 15 a 29 anos de baixa renda</b>, com a ID Jovem.</span></li>
+        <li><i data-lucide="book-open" class="ico y"></i><span><b>Professores da rede pública de São Paulo</b> (estado e municípios de SP), pela lei paulista. Professor de SC, em princípio, não entra.</span></li>
+      </ul>
+      <p class="note" style="margin-top:12px">A meia de estudante e de jovem é limitada a 40% dos ingressos do show, então costuma acabar antes. A de 60+ não tem esse limite.</p>
+    </div>
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="tag" class="ico"></i>Quanto fica a meia</h3>
+      <div class="scroll"><table class="tbl">
+        <thead><tr><th>Setor</th><th>Inteira</th><th>Meia</th></tr></thead>
+        <tbody>
+          <tr><td>Cadeira inferior</td><td>R$ 590<br><span class="note">R$ 708 no site</span></td><td><b>R$ 295</b><br><span class="note">R$ 354 no site</span></td></tr>
+          <tr><td>Pista premium</td><td>R$ 690<br><span class="note">R$ 828 no site</span></td><td><b>R$ 345</b><br><span class="note">R$ 414 no site</span></td></tr>
+          <tr><td>Cadeira superior</td><td>R$ 350<br><span class="note">R$ 420 no site</span></td><td><b>R$ 175</b><br><span class="note">R$ 210 no site</span></td></tr>
+          <tr><td>Pista</td><td>R$ 390<br><span class="note">R$ 468 no site</span></td><td><b>R$ 195</b><br><span class="note">R$ 234 no site</span></td></tr>
+        </tbody>
+      </table></div>
+      <p class="note">“No site” = preço do ingresso + 20% de taxa da Ticketmaster. No simulador dá para ligar a meia.</p>
+      <p class="note">Quem estiver fazendo faculdade, pós ou curso técnico: vale emitir a CIE antes de 03/12.</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- COMIDA -->
+<section id="comida"><div class="wrap">
+  <div class="kicker">Quanto separar para comer</div>
+  <h2>Mercado e restaurante</h2>
+  <p class="lead">Projeção por pessoa para o fim de semana do cenário B (sexta à noite até domingo à tarde). Depende muito de onde a gente for, então são três perfis. No cenário C sai um pouco menos (chega sábado de manhã) e no A, só almoço e o que consumir no estádio.</p>
+  <div class="grid g3" style="margin-top:22px">
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="shopping-basket" class="ico"></i>Econômico</h3>
+      <div class="out" style="font-size:2.8rem">≈ R$ 190</div>
+      <ul class="chk" style="margin-top:12px">
+        <li><i data-lucide="pizza" class="ico y"></i><span>Pizza no apê na sexta: R$ 35</span></li>
+        <li><i data-lucide="shopping-cart" class="ico y"></i><span>Mercado para 2 cafés da manhã e lanches: R$ 35 (≈ R$ 140 a compra dividida por 4)</span></li>
+        <li><i data-lucide="utensils" class="ico y"></i><span>2 almoços simples (prato feito, por quilo): R$ 90</span></li>
+        <li><i data-lucide="cup-soda" class="ico y"></i><span>Água e lanche no estádio: R$ 30</span></li>
+      </ul>
+    </div>
+    <div class="card" style="border:2px solid #c3b6ff">
+      <h3 class="ttl"><i data-lucide="utensils-crossed" class="ico"></i>Equilibrado <span class="badge" style="background:#6a6fb0">usado nos cenários</span></h3>
+      <div class="out" style="font-size:2.8rem">≈ R$ 300</div>
+      <ul class="chk" style="margin-top:12px">
+        <li><i data-lucide="pizza" class="ico y"></i><span>Pizza ou lanche na sexta: R$ 45</span></li>
+        <li><i data-lucide="shopping-cart" class="ico y"></i><span>Mercado para os cafés: R$ 35</span></li>
+        <li><i data-lucide="utensils" class="ico y"></i><span>Almoço de sábado num restaurante bom: R$ 80</span></li>
+        <li><i data-lucide="beer" class="ico y"></i><span>Bebida e lanche no estádio: R$ 60</span></li>
+        <li><i data-lucide="sandwich" class="ico y"></i><span>Almoço de domingo (Mercadão ou Paulista): R$ 80</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="wine" class="ico"></i>Caprichado</h3>
+      <div class="out" style="font-size:2.8rem">≈ R$ 600</div>
+      <ul class="chk" style="margin-top:12px">
+        <li><i data-lucide="utensils" class="ico y"></i><span>Jantar fora na sexta: R$ 80</span></li>
+        <li><i data-lucide="croissant" class="ico y"></i><span>2 cafés da manhã em padaria/café: R$ 100</span></li>
+        <li><i data-lucide="chef-hat" class="ico y"></i><span>Almoço especial no sábado: R$ 150</span></li>
+        <li><i data-lucide="beer" class="ico y"></i><span>Bebidas e lanche no estádio: R$ 90</span></li>
+        <li><i data-lucide="wine" class="ico y"></i><span>Almoço de domingo em restaurante conhecido: R$ 180</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="note" style="margin-top:12px">Estimativas por pessoa, com bebida não alcoólica e 10% de serviço. Dentro do estádio tudo custa mais caro que na rua. Quando vocês me passarem os lugares que querem conhecer, troco esses valores pelos preços reais de cada um.</p>
+</div></section>
+
+<!-- AIRBNB -->
+<section id="airbnb"><div class="wrap">
+  <div class="kicker">Cenários B e C</div>
+  <h2>5 apês de 2 quartos perto do estádio</h2>
+  <p class="lead"><b>Os 2 quartos ficam para vocês três; eu fico no sofá da sala.</b> Busca de hoje: apê inteiro, 4 hóspedes, <b>sex 02 a dom 04/07</b> (2 noites). O preço é o total com taxas; embaixo, dividido por 4. Toque para abrir o anúncio com mais fotos.</p>
+  <div class="ab" style="margin-top:22px">
+    <a href="https://www.airbnb.com.br/rooms/1450932455752848455?check_in=2027-07-02&check_out=2027-07-04&adults=4" target="_blank" rel="noopener"><div class="card c"><img src="img/ab1.jpg" alt="Apê na Barra Funda ao lado do Allianz e do metrô"><div class="b"><div class="n">Barra Funda, ao lado do estádio e do metrô</div><div class="m"><span><i data-lucide="bed" class="ico"></i>2 quartos · 3 camas</span><span><i data-lucide="bath" class="ico"></i>1 banheiro</span><span><i data-lucide="star" class="ico"></i>4,79 (38)</span></div><div class="p"><b>R$ 766</b><span class="note">≈ R$ 192 por pessoa</span></div></div></div></a>
+    <a href="https://www.airbnb.com.br/rooms/1491418074491006704?check_in=2027-07-02&check_out=2027-07-04&adults=4" target="_blank" rel="noopener"><div class="card c"><img src="img/ab2.jpg" alt="Apê na Barra Funda perto do Memorial"><div class="b"><div class="n">Barra Funda, perto do Allianz e do Memorial da América Latina</div><div class="m"><span><i data-lucide="bed" class="ico"></i>2 quartos · 3 camas</span><span><i data-lucide="bath" class="ico"></i>1 banheiro</span><span><i data-lucide="star" class="ico"></i>4,93 (46)</span></div><div class="p"><b>R$ 789</b><span class="note">≈ R$ 197 por pessoa</span></div></div></div></a>
+    <a href="https://www.airbnb.com.br/rooms/1354575423036978408?check_in=2027-07-02&check_out=2027-07-04&adults=4" target="_blank" rel="noopener"><div class="card c"><img src="img/ab3.jpg" alt="Apê a 4 minutos do metrô Barra Funda"><div class="b"><div class="n">Barra Funda, a 4 min do metrô e do estádio</div><div class="m"><span><i data-lucide="bed" class="ico"></i>2 quartos · 3 camas</span><span><i data-lucide="bath" class="ico"></i>1 banheiro</span><span><i data-lucide="star" class="ico"></i>4,97 (116)</span></div><div class="p"><b>R$ 870</b><span class="note">≈ R$ 218 por pessoa</span></div></div></div></a>
+    <a href="https://www.airbnb.com.br/rooms/826021540854776221?check_in=2027-07-02&check_out=2027-07-04&adults=4" target="_blank" rel="noopener"><div class="card c"><img src="img/ab4.jpg" alt="Duplex em Perdizes a 5 minutos do estádio"><div class="b"><div class="n">Perdizes, duplex a 5 min do Nubank Parque</div><div class="m"><span><i data-lucide="bed" class="ico"></i>2 quartos · 5 camas</span><span><i data-lucide="bath" class="ico"></i>2 banheiros</span><span><i data-lucide="star" class="ico"></i>4,96 (95)</span></div><div class="p"><b>R$ 1.454</b><span class="note">≈ R$ 364 por pessoa</span></div></div></div></a>
+    <a href="https://www.airbnb.com.br/rooms/1283999184447084332?check_in=2027-07-02&check_out=2027-07-04&adults=4" target="_blank" rel="noopener"><div class="card c"><img src="img/ab5.jpg" alt="Apê em Perdizes ao lado do estádio"><div class="b"><div class="n">Perdizes, colado no Nubank Parque</div><div class="m"><span><i data-lucide="bed" class="ico"></i>2 quartos · 3 camas</span><span><i data-lucide="bath" class="ico"></i>2 banheiros</span><span><i data-lucide="star" class="ico"></i>4,93 (86)</span></div><div class="p"><b>R$ 1.770</b><span class="note">≈ R$ 443 por pessoa</span></div></div></div></a>
+  </div>
+  <p class="note" style="margin-top:14px">Os 3 primeiros têm o melhor preço. O duplex (4º) é o melhor se entrar mais gente, e ter 2 banheiros faz diferença com 4 pessoas se arrumando para o show. Em data de show os preços sobem rápido quando os ingressos esgotam; a maioria tem cancelamento grátis, então dá para reservar logo depois de garantir o ingresso.</p>
+</div></section>
+
+<!-- PASSEIOS -->
+<section id="passeios"><div class="wrap">
+  <div class="kicker">Cenários B e C</div>
+  <h2>O que dá para fazer em SP</h2>
+  <p class="lead">Um rascunho de fim de semana, tudo perto do estádio ou a poucas estações de metrô.</p>
+  <div class="grid g4" style="margin-top:22px">
+    <div class="card place"><img src="img/beco.jpg" alt="Grafites do Beco do Batman"><div class="b"><h3>Beco do Batman</h3><p>Vielas grafitadas na Vila Madalena. Sábado dá para emendar com a feirinha da Benedito Calixto.</p><div class="meta"><span><i data-lucide="wallet" class="ico"></i>grátis</span><span><i data-lucide="clock" class="ico"></i>1 a 2 h</span></div></div></div>
+    <div class="card place"><img src="img/sesc.jpg" alt="Sesc Pompeia"><div class="b"><h3>Sesc Pompeia</h3><p>Antiga fábrica transformada pela Lina Bo Bardi, com café e exposições.</p><div class="meta"><span><i data-lucide="wallet" class="ico"></i>grátis</span><span><i data-lucide="map-pin" class="ico"></i>perto do estádio</span></div></div></div>
+    <div class="card place"><img src="img/masp.jpg" alt="MASP na Avenida Paulista"><div class="b"><h3>MASP e Paulista</h3><p>Domingo a avenida fecha para carros e vira um passeio a pé.</p><div class="meta"><span><i data-lucide="wallet" class="ico"></i>museu ≈ R$ 85</span><span><i data-lucide="clock" class="ico"></i>meio dia</span></div></div></div>
+    <div class="card place"><img src="img/mercadao.jpg" alt="Mercado Municipal de São Paulo"><div class="b"><h3>Mercadão</h3><p>Os vitrais, as frutas e o famoso sanduíche de mortadela.</p><div class="meta"><span><i data-lucide="wallet" class="ico"></i>sanduíche ≈ R$ 50</span><span><i data-lucide="clock" class="ico"></i>2 h</span></div></div></div>
+  </div>
+
+  <div class="grid g3" style="margin-top:22px">
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="moon-star" class="ico"></i>Sexta 02/07</h3>
+      <div class="slot"><div class="h">19h</div><p><b>B:</b> voo direto para Congonhas e Uber até o apê (≈ R$ 57 o carro). <b>C:</b> ônibus noturno.</p></div>
+      <div class="slot"><div class="h">22h</div><p>Chega, pizza e cama.</p></div>
+    </div>
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="mic-vocal" class="ico"></i>Sábado 03/07</h3>
+      <div class="slot"><div class="h">9h30</div><p><b>Beco do Batman</b> e feirinha.</p></div>
+      <div class="slot"><div class="h">13h</div><p>Almoço na Pompeia ou nos shoppings <b>Bourbon</b> ou <b>West Plaza</b>, colados no estádio. Descanso no apê.</p></div>
+      <div class="slot"><div class="h">17h</div><p>Ir a pé para o estádio, de casaco, perto da abertura dos portões (16h): a cadeira provavelmente não é numerada, então quem chega antes escolhe o lugar.</p></div>
+      <div class="slot"><div class="h">19h30</div><p><b>Show.</b> Depois, volta a pé (sem tarifa dinâmica do Uber).</p></div>
+    </div>
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="coffee" class="ico"></i>Domingo 04/07</h3>
+      <div class="slot"><div class="h">10h</div><p><b>Paulista e MASP</b>, ou <b>Mercadão</b>.</p></div>
+      <div class="slot"><div class="h">tarde</div><p>Volta. <b>B:</b> voo para Florianópolis. <b>C:</b> ônibus noturno saindo da Barra Funda.</p></div>
+    </div>
+  </div>
+
+  <div class="card" style="margin-top:18px;border:2px solid #c3b6ff">
+    <h3 class="ttl"><i data-lucide="message-circle-heart" class="ico"></i>O que vocês querem conhecer?</h3>
+    <p class="note" style="font-size:.95rem">Esse roteiro é só um ponto de partida. Me mandem no grupo o que cada uma quer muito fazer em SP: <b>um ponto turístico, um restaurante, uma loja, uma igreja, um café</b>, o que for. Com a lista na mão eu monto um roteiro em ordem lógica (sem zigue-zague pela cidade) e com os custos de cada parada.</p>
+  </div>
+  <div class="card" style="margin-top:14px">
+    <h3 class="ttl"><i data-lucide="clock-arrow-up" class="ico"></i>Alguém quer ir antes?</h3>
+    <p class="note">Fechado. Quem puder chegar na quinta ou na sexta de manhã vai na frente e a gente se encontra lá: é só acrescentar uma noite no Airbnb (≈ R$ 100 a mais por pessoa). No cenário A (excursão), o horário de chegada em SP é o da excursão: vou perguntar ao Renato, da Petry, se o ônibus chega sábado cedo e se dá para passear antes do show.</p>
+  </div>
+</div></section>
+
+<!-- COMPRA -->
+<section id="compra"><div class="wrap">
+  <div class="kicker">Quinta, 03/12, às 10h</div>
+  <h2>O plano para o dia da venda</h2>
+  <p class="lead">Vai esgotar rápido. Se cada um tentar comprar o seu, a chance de ficarmos separados (ou de alguém ficar sem) é grande. Então:</p>
+  <div class="grid g2" style="margin-top:22px">
+    <div class="card steps">
+      <div class="st"><div class="n">1</div><div><b>Até 02/12: conta criada na Ticketmaster</b><p>Cada um com a conta criada, logada e testada no celular e no computador. Baixar também o app <b>Quentro</b> (o ingresso é ativado por ele).</p></div></div>
+      <div class="st"><div class="n">2</div><div><b>9h30: todo mundo na fila</b><p>Os 4 entram na fila virtual ao mesmo tempo, cada um num aparelho; quem tiver dois aparelhos usa os dois. Grupo do WhatsApp aberto.</p></div></div>
+      <div class="st"><div class="n">3</div><div><b>Quem passar primeiro compra para os 4</b><p>Avisa no grupo e compra <b>4 ingressos juntos</b>, no setor combinado (o limite oficial é de 6 por CPF, sendo no máximo 2 meias). Os outros seguem na fila até a compra confirmar.</p></div></div>
+      <div class="st"><div class="n">4</div><div><b>Quem compra paga com o próprio cartão, e todos fazem o Pix na hora</b><p>Regra da Ticketmaster: o cartão tem que ser do dono da conta que está comprando. Não dá para usar o cartão de outra pessoa. Por isso, o ideal é que quem tem limite no cartão esteja na fila.</p></div></div>
+      <div class="st"><div class="n">5</div><div><b>Se o setor esgotar</b><p>Plano B já combinado antes: cadeira inferior, depois pista premium, depois cadeira superior. Assim ninguém precisa decidir na correria.</p></div></div>
+    </div>
+    <div>
+      <div class="card" style="border:2px solid #ffd7a8">
+        <h3 class="ttl"><i data-lucide="credit-card" class="ico"></i>Preciso de uma ajuda aqui</h3>
+        <p class="note" style="font-size:.97rem">Sendo sincero: meu cartão não vai ter limite disponível nessa data para comprar os 4. E pela regra da Ticketmaster <b>o pagamento tem que ser com o cartão de quem é dono da conta que está comprando</b>, então não dá para alguém passar o cartão para outra pessoa usar. Por isso, quem tiver limite no cartão para os 4 precisa estar na fila com a própria conta. Se uma de vocês passar primeiro e tiver limite, compra os 4; se não tiver, segura a vaga e avisa no grupo enquanto quem tem limite continua tentando.</p>
+        <p class="note" style="font-size:.97rem">Todo mundo faz <b>o Pix da sua parte</b> assim que a compra confirmar.</p>
+        <div class="scroll"><table class="tbl" style="margin-top:8px">
+          <thead><tr><th>Setor (4 inteiras, com a taxa do site)</th><th>No cartão</th><th>Pix de cada um</th></tr></thead>
+          <tbody>
+            <tr><td>Cadeira inferior</td><td>R$ 2.832</td><td>R$ 708</td></tr>
+            <tr><td>Pista premium</td><td>R$ 3.312</td><td>R$ 828</td></tr>
+            <tr><td>Cadeira superior</td><td>R$ 1.680</td><td>R$ 420</td></tr>
+          </tbody>
+        </table></div>
+        <p class="note">Dá para parcelar em até <b>6x sem juros</b> (cartão Elo: até 8x). Aí o Pix de cada um também pode ser em 6 vezes.</p>
+      </div>
+      <div class="card" style="margin-top:14px">
+        <h3 class="ttl"><i data-lucide="badge-check" class="ico"></i>Alguém tem cartão Elo?</h3>
+        <p class="note">Se tiver, tenta já na <b>pré-venda de 01 ou 02/12</b>, e aí a gente nem precisa da maratona do dia 3.</p>
+      </div>
+    </div>
+  </div>
+  <p class="note" style="margin-top:14px"><i data-lucide="triangle-alert" class="ico"></i> O ingresso não precisa estar no nome de quem vai: a Ticketmaster diz que a maioria dos eventos não exige ingresso nominal (só a meia precisa de comprovante), e a página deste show não pede. Os ingressos ficam no app Quentro de quem comprou; se a organização liberar a transferência perto da data, cada uma recebe o seu no celular, e se não liberar a gente entra junto com os QR Codes no celular de quem comprou. Na hora da compra, olhar se o mapa oferece escolha de assento: se oferecer, a cadeira é marcada e escolhemos 4 lado a lado.</p>
+</div></section>
+
+<!-- MAIS GENTE -->
+<section id="mais"><div class="wrap">
+  <div class="kicker">E se o grupo mudar?</div>
+  <h2>Simulei para 4, mas dá para crescer</h2>
+  <div class="grid g2" style="margin-top:22px">
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="user-plus" class="ico"></i>Mais alguém quer ir ao show</h3>
+      <p class="note">Pode chamar. O que muda:</p>
+      <ul class="chk">
+        <li><i data-lucide="check" class="ico y"></i><span>Precisamos saber <b>antes de 03/12</b>, para comprar todos os ingressos juntos (um CPF compra até 6; acima disso, entra o CPF de mais alguém).</span></li>
+        <li><i data-lucide="check" class="ico y"></i><span>Apê de 3 quartos, ou o duplex de 5 camas, e o Airbnb por pessoa fica mais barato.</span></li>
+        <li><i data-lucide="check" class="ico y"></i><span>Na excursão ou no ônibus, é só mais uma passagem.</span></li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3 class="ttl"><i data-lucide="heart-handshake" class="ico"></i>Os maridos querem ir, mas não ao show</h3>
+      <p class="note">Também funciona: eles vão junto, aproveitam São Paulo no sábado (jogo, bar, Vila Madalena) enquanto a gente vê o show, e nos encontramos depois.</p>
+      <ul class="chk">
+        <li><i data-lucide="check" class="ico y"></i><span>Eles não precisam de ingresso, só de transporte e hospedagem.</span></li>
+        <li><i data-lucide="check" class="ico y"></i><span>Apê de 3 a 4 quartos para 7 a 8 pessoas perto do estádio: hoje sai entre <b>R$ 3.100 e R$ 5.000</b> as 2 noites (≈ R$ 400 a R$ 620 por pessoa).</span></li>
+        <li><i data-lucide="check" class="ico y"></i><span>No cenário B, cada marido soma ≈ R$ 1.290 de voo, mais a parte dele no apê.</span></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<!-- DICAS -->
+<section id="dicas"><div class="wrap">
+  <div class="kicker">Para não passar perrengue</div>
+  <h2>Dicas do Nubank Parque</h2>
+  <div class="grid g3" style="margin-top:22px">
+    <div class="card"><h3 class="ttl"><i data-lucide="backpack" class="ico"></i>Pode levar</h3><ul class="chk">
+      <li><i data-lucide="check" class="ico y"></i><span>Bolsa pequena (até 30 x 30 cm)</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span>Garrafinha plástica transparente de até 600 ml, sem tampa</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span>Power bank pequeno</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span>Capa de chuva</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span>Barra de cereal, fruta em pote</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span><b>Casaco de verdade</b></span></li></ul></div>
+    <div class="card"><h3 class="ttl"><i data-lucide="ban" class="ico"></i>Não pode</h3><ul class="chk">
+      <li><i data-lucide="x" class="ico x"></i><span>Guarda-chuva</span></li>
+      <li><i data-lucide="x" class="ico x"></i><span>Garrafa térmica ou de vidro</span></li>
+      <li><i data-lucide="x" class="ico x"></i><span>Cadeirinha ou banquinho</span></li>
+      <li><i data-lucide="x" class="ico x"></i><span>Bolsa grande ou mochila</span></li></ul>
+      <p class="note" style="margin-top:10px">Regras de shows recentes no estádio; a lista oficial sai perto da data.</p></div>
+    <div class="card"><h3 class="ttl"><i data-lucide="train-front" class="ico"></i>Chegar e sair</h3><ul class="chk">
+      <li><i data-lucide="check" class="ico y"></i><span>Metrô <b>Palmeiras-Barra Funda</b> (linha vermelha), 10 a 15 min a pé. Tarifa R$ 5,40.</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span>Na saída o Uber pode até triplicar de preço. Andar até a <b>Av. Pompeia</b> antes de pedir.</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span>Ficando a pé do estádio, nem precisa.</span></li>
+      <li><i data-lucide="check" class="ico y"></i><span>Shoppings <b>Bourbon</b> e <b>West Plaza</b> ao lado: almoço e banheiro antes dos portões.</span></li></ul></div>
+  </div>
+</div></section>
+
+<!-- VOTAR -->
+<section id="votar"><div class="wrap">
+  <div class="poll">
+    <div class="kicker" style="color:#c9cbe6">Agora é com vocês</div>
+    <h2>Votem na enquete do grupo</h2>
+    <p class="lead" style="margin:0">Vou mandar 3 enquetes rápidas no grupo. Dá para marcar mais de uma opção se ficar em dúvida.</p>
+    <div class="q"><b><i data-lucide="route" class="ico"></i>1. Como a gente vai? (total por pessoa, com cadeira inferior)</b><div>A: excursão bate-volta (≈ R$ 1.380) · B: avião + Airbnb (≈ R$ 2.550) · C: ônibus de linha + Airbnb (≈ R$ 1.540)</div></div>
+    <div class="q"><b><i data-lucide="armchair" class="ico"></i>2. Qual setor?</b><div>Cadeira inferior: R$ 590 (R$ 708 no site) · Pista premium: R$ 690 (R$ 828 no site) · Cadeira superior: R$ 350 (R$ 420 no site) · Pista: R$ 390 (R$ 468 no site)</div></div>
+    <div class="q"><b><i data-lucide="users" class="ico"></i>3. Mais alguém vem?</b><div>Só nós 4 · Vou chamar mais alguém para o show · Marido vem, mas não vai ao show · Ainda não sei</div></div>
+    <div class="q"><b><i data-lucide="message-square" class="ico"></i>E ainda</b><div>Quem tem limite no cartão para comprar os 4 no dia 03/12 (tem que ser na própria conta)? Alguém tem Elo, ou o marido tem? E qual lugar de SP cada uma quer conhecer?</div></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <p>Montado em 28/11/2026 com os preços do dia: ingressos (Ticketmaster e imprensa), voos (Google Voos), Airbnb (busca para 02 a 04/07/2027) e excursão (anúncio da Petry Excursões; informações com o Renato, (48) 99992-1429). Valores com “≈” são estimativas e mudam até a compra.</p>
+  <p>Pôster e mapa: divulgação oficial da turnê (Ticketmaster / Live Nation). Fotos via Wikimedia Commons: MASP, Beco do Batman, Sesc Pompeia e Mercadão (licenças Creative Commons). Fotos dos apês: anúncios do Airbnb. Ícones: Lucide.</p>
+</div></footer>
+
+<script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script>
+<script>
+try{lucide.createIcons();}catch(e){}
+document.querySelectorAll('.yt').forEach(b=>b.addEventListener('click',()=>{if(b.querySelector('iframe'))return;b.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen title="Vídeo do setor"></iframe>';}));
+
+
+(function(){
+  const alvo=new Date('2026-12-03T10:00:00-03:00').getTime();
+  const el=document.getElementById('count');
+  function tick(){
+    let d=Math.max(0,alvo-Date.now());
+    const dd=Math.floor(d/864e5);d-=dd*864e5;
+    const hh=Math.floor(d/36e5);d-=hh*36e5;
+    const mm=Math.floor(d/6e4);
+    el.innerHTML=[[dd,'dias'],[hh,'horas'],[mm,'min']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
+  }
+  tick();setInterval(tick,30000);
+})();
+
+(function(){
+  const st={scn:'A',set:708,ab:870,pp:4,meia:1,food:1};
+  const fmt=v=>'R$ '+Math.round(v).toLocaleString('pt-BR');
+  function calc(){
+    let t=0,c=0,f=0,obs='';
+    if(st.scn==='A'){t=550;f=120;obs='Excursão da Petry: dorme no ônibus, sem hospedagem.';}
+    if(st.scn==='B'){t=1291+120/st.pp;c=st.ab/st.pp;f=300;obs='Voo LATAM direto, Uber do aeroporto e 2 noites de Airbnb.';}
+    if(st.scn==='C'){t=470;c=(st.ab/2)/st.pp;f=250;obs='Ônibus de linha e 1 noite de Airbnb (metade do valor de 2 noites).';}
+    f=f*st.food;
+    const itens=[['Ingresso',st.set*st.meia],['Transporte',t],['Hospedagem',c],['Comida e passeio',f]];
+    const tot=itens.reduce((a,b)=>a+b[1],0);
+    document.getElementById('tot').textContent=fmt(tot);
+    document.getElementById('obs').textContent=obs;
+    const max=Math.max(...itens.map(i=>i[1]),1);
+    document.getElementById('bars').innerHTML=itens.map(([n,v])=>`<div class="bar"><span>${n}</span><div class="t"><i style="width:${v/max*100}%"></i></div><span>${v?fmt(v):'não tem'}</span></div>`).join('');
+    document.querySelectorAll('[data-k="ab"],[data-k="pp"]').forEach(s=>s.classList.toggle('off',st.scn==='A'));
+  }
+  document.querySelectorAll('.seg').forEach(seg=>{
+    seg.addEventListener('click',e=>{
+      const b=e.target.closest('button');if(!b)return;
+      seg.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+      const k=seg.dataset.k;st[k]=k==='scn'?b.dataset.v:+b.dataset.v;calc();
+    });
+  });
+  calc();
+})();
+</script>
+</body>
+</html>
